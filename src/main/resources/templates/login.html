@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .login-container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            min-width: 300px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .oauth-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            transition: opacity 0.3s;
+        }
+        .oauth-btn:hover {
+            opacity: 0.8;
+        }
+        .google-btn {
+            background-color: #4285f4;
+        }
+        .kakao-btn {
+            background-color: #fee500;
+            color: #000000;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            color: #667eea;
+            text-decoration: none;
+        }
+        .back-btn:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+<div class="login-container">
+    <h2>소셜 로그인</h2>
+    <a href="/oauth2/authorization/google" class="oauth-btn google-btn">
+        Google로 로그인
+    </a>
+    <a href="/oauth2/authorization/kakao" class="oauth-btn kakao-btn">
+        Kakao로 로그인
+    </a>
+    <a href="/" class="back-btn">← 메인으로 돌아가기</a>
+</div>
+</body>
+</html>
